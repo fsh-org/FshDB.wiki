@@ -1,3 +1,3 @@
 [[Home|home]]\
-DB\
+DB
 - [[Constructor|db-constructor]]
